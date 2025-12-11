@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\bin\Debug\net9.0\Dustov.exe
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\bin\Debug\net9.0\Dustov.deps.json
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\bin\Debug\net9.0\Dustov.runtimeconfig.json
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\bin\Debug\net9.0\Dustov.dll
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\bin\Debug\net9.0\Dustov.pdb
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.AssemblyInfo.cs
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.dll
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\refint\Dustov.dll
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.pdb
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\Dustov.genruntimeconfig.cache
+C:\Users\Hp\Desktop\C# Dustov Muhammad\Dustov\obj\Debug\net9.0\ref\Dustov.dll
